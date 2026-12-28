@@ -76,10 +76,11 @@ function MermaidDiagram({ id, code, title }: { id: string; code: string; title: 
     const width = box.clientWidth
     const optimalH = Math.min(720, Math.max(260, Math.round(width * aspect)))
     svgEl.removeAttribute('style')
+    svgEl.setAttribute('aria-label', title)
     svgEl.setAttribute('width', String(width))
     svgEl.setAttribute('height', String(optimalH))
     box.style.height = `${optimalH}px`
-  }, [svg, boxSize])
+  }, [svg, boxSize, title])
 
   useEffect(() => {
     let cancelled = false
