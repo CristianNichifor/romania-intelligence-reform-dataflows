@@ -8,7 +8,7 @@ export const MERMAID_CONFIG = {
   theme: 'base',
   securityLevel: 'strict',
   fontFamily: FONT,
-  flowchart: { curve: 'basis', padding: 12, nodeSpacing: 36, rankSpacing: 36, htmlLabels: true },
+  flowchart: { curve: 'basis', padding: 12, nodeSpacing: 36, rankSpacing: 36 },
   themeVariables: {
     darkMode: true,
     background: '#070d18',
