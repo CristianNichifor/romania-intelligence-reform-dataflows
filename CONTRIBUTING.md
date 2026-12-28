@@ -41,3 +41,18 @@ Use `wt new chore/my-change origin/dev` under `<repo>/.worktrees/`; without wt,
 use a separate clone and a topic branch from origin/dev. State acceptance
 criteria, relevant flow IDs/spec sections, positive and rejection cases, and
 actual command results in each issue/PR. Publishing is maintainer-operated.
+
+## Staging candidate
+
+The read-only release-candidate workflow verifies the exact commit on a push
+or manual run on `dev`. It uploads `candidate-<sha>-<run_id>-<run_attempt>`
+for 14 days. The SHA-256 in `candidate.json` covers the sibling
+`candidate.tar.gz`. Only `dist/` is public. Keep `functions/` beside it
+so the Pages preview middleware stays in place. The app lives under
+`/romania-intelligence-reform-dataflows/` with root headers and a redirect.
+
+After verification, run `bash scripts/package-candidate.sh <new-directory>`
+with the Actions repository, ref, SHA, run ID and attempt variables to test
+packaging on Linux with GNU tar and jq. Local samples have no release authority.
+The staging label is a requested gate. Verify the trusted run and digest
+independently before staging. This workflow never deploys or approves releases.
