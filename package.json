@@ -14,11 +14,11 @@
     "verify": "npm run lint && npm test && npm run build && npm run test:e2e && npm audit --audit-level=high"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^6.0.0",
-    "@fontsource/ibm-plex-sans": "^6.0.0",
-    "@fontsource/space-grotesk": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@fontsource/ibm-plex-sans": "^6.0.1",
+    "@fontsource/space-grotesk": "^6.0.1",
     "@xyflow/react": "^13.1.0",
-    "markdown-it": "^15.2.1",
+    "markdown-it": "^15.2.2",
     "mermaid": "^13.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
